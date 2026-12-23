@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>【WHITE SCORPION × bis】W Queen決定戦！ランキング推移トラッカー</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+</head>
+<body data-theme="cute">
+  <div class="bg-glow"></div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <div class="header-title-area">
+        <div class="badge-row">
+          <span class="event-badge">SHOWROOM × bis 特別企画</span>
+          <span class="countdown-badge" id="countdownBadge">残り時間計算中...</span>
+        </div>
+        <h1>【WHITE SCORPION × bis】W Queen決定戦！</h1>
+        <p class="subtitle">
+          15分ごとの自動記録 ＋ リアルタイムAPI連携で、毎時・毎日・15分ごとの上昇量と累計推移を可視化
+          <a class="lp-link" href="https://lp.showroom-live.com/whitescorpion_bis_wqueen/" target="_blank" rel="noopener noreferrer">公式LPを開く ↗</a>
+        </p>
+      </div>
+
+      <div class="header-controls">
+        <div class="sync-status">
+          <div class="sync-line">
+            <span class="dot dot-saved"></span>
+            <span>蓄積更新: <strong id="savedUpdatedAt">-</strong></span>
+          </div>
+          <div class="sync-line">
+            <span class="dot dot-live" id="liveDot"></span>
+            <span>LIVE取得: <strong id="liveUpdatedAt">-</strong></span>
+          </div>
+        </div>
+        <div class="action-buttons">
+          <button class="btn btn-primary" id="refreshBtn" type="button">↻ 今すぐ更新</button>
+          <label class="toggle-chip" title="60秒ごとにSHOWROOM APIと蓄積データを再取得します">
+            <input type="checkbox" id="autoRefreshToggle" checked />
+            <span>60秒自動更新</span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Division Tabs -->
+    <section class="division-bar">
+      <div class="division-tabs" role="tablist" aria-label="部門切り替え">
+        <button class="division-tab active" data-division="cute" role="tab" aria-selected="true" type="button">
+          <span class="tab-emoji">🩷</span>
+          <span class="tab-text">
+            <strong>Cute部門</strong>
+            <small id="cuteLeaderPreview">読込中...</small>
+          </span>
+        </button>
+        <button class="division-tab" data-division="cool" role="tab" aria-selected="false" type="button">
+          <span class="tab-emoji">🔹</span>
+          <span class="tab-text">
+            <strong>Cool部門</strong>
+            <small id="coolLeaderPreview">読込中...</small>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- KPI Cards -->
+    <section class="kpi-grid" id="kpiGrid">
+      <article class="kpi-card">
+        <span class="kpi-label">現在の1位</span>
+        <div class="kpi-value" id="kpiLeaderName">-</div>
+        <div class="kpi-sub" id="kpiLeaderScore">-</div>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">1位と2位の差</span>
+        <div class="kpi-value" id="kpiLeadGap">-</div>
+        <div class="kpi-sub" id="kpiSecondName">-</div>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">部門合計ポイント</span>
+        <div class="kpi-value" id="kpiTotalScore">-</div>
+        <div class="kpi-sub" id="kpiTodayTotalDelta">-</div>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">記録スナップショット</span>
+        <div class="kpi-value" id="kpiSnapCount">-</div>
+        <div class="kpi-sub" id="kpiRecordRange">-</div>
+      </article>
+    </section>
+
+    <!-- Main Chart Panel -->
+    <section class="panel chart-panel">
+      <div class="panel-header">
+        <div class="chart-mode-tabs" role="tablist" aria-label="グラフ種類">
+          <button class="mode-tab active" data-mode="hourly" type="button">毎時の上昇量</button>
+          <button class="mode-tab" data-mode="daily" type="button">毎日の上昇量</button>
+          <button class="mode-tab" data-mode="quarter" type="button">15分ごとの上昇量</button>
+          <button class="mode-tab" data-mode="cumulative" type="button">累計ポイント推移</button>
+        </div>
+
+        <div class="chart-toolbar">
+          <div class="toolbar-group" id="rangeControl">
+            <label for="rangeSelect">期間</label>
+            <select id="rangeSelect"></select>
+          </div>
+          <div class="toolbar-group" id="chartStyleControl">
+            <label for="chartStyleSelect">形式</label>
+            <select id="chartStyleSelect">
+              <option value="bar">棒グラフ（並列）</option>
+              <option value="stacked">棒グラフ（積み上げ）</option>
+              <option value="line">折れ線</option>
+            </select>
+          </div>
+          <button class="btn btn-ghost" id="exportCsvBtn" type="button">⬇ CSV出力</button>
+        </div>
+      </div>
+
+      <!-- Member Filter Chips -->
+      <div class="member-filter-bar">
+        <div class="filter-presets">
+          <button class="preset-btn" data-preset="top3" type="button">上位3名</button>
+          <button class="preset-btn" data-preset="top5" type="button">上位5名</button>
+          <button class="preset-btn" data-preset="all" type="button">全員</button>
+          <button class="preset-btn" data-preset="none" type="button">解除</button>
+        </div>
+        <div class="member-chips" id="memberChips"></div>
+      </div>
+
+      <div class="chart-note" id="chartNote"></div>
+
+      <div class="chart-container">
+        <canvas id="mainChart"></canvas>
+        <div class="empty-overlay hidden" id="emptyOverlay">
+          <div class="empty-box">
+            <h3>データ蓄積を開始した直後です</h3>
+            <p id="emptyMessage">15分ごとの自動記録（または60秒後のLIVE更新）で2点以上のデータが揃うと、ここに毎時・毎日・15分ごとの上昇量グラフが表示されます。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Current Ranking Table -->
+    <section class="panel">
+      <div class="panel-header">
+        <div>
+          <h2 class="panel-title">現在のランキング &amp; 上昇量</h2>
+          <p class="panel-desc">1位: bis撮り下ろしソロ掲載 / 1〜3位: オリジナル限定ギフト継続実装</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table" id="rankingTable">
+          <thead>
+            <tr>
+              <th class="col-rank">順位</th>
+              <th class="col-member">メンバー</th>
+              <th class="col-num">現在ポイント</th>
+              <th class="col-num">1位との差</th>
+              <th class="col-num">直近15分</th>
+              <th class="col-num">直近1時間</th>
+              <th class="col-num">本日上昇量</th>
+            </tr>
+          </thead>
+          <tbody id="rankingTbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Period Breakdown Table (Hourly / Daily) -->
+    <section class="panel">
+      <div class="panel-header">
+        <div>
+          <h2 class="panel-title" id="breakdownTitle">時間帯別 / 日別 上昇量テーブル</h2>
+          <p class="panel-desc" id="breakdownDesc">メンバーごとの期間別増加ポイント一覧（新しい順）</p>
+        </div>
+        <div class="breakdown-switch">
+          <button class="mini-tab active" data-breakdown="hourly" type="button">毎時</button>
+          <button class="mini-tab" data-breakdown="daily" type="button">毎日</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table compact" id="breakdownTable">
+          <thead id="breakdownThead"></thead>
+          <tbody id="breakdownTbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>
+        データソース: SHOWROOM公式ギフトランキングAPI（Cute: 1381 / Cool: 1382）<br />
+        開催期間: 2026/12/21(月) 17:00 〜 2026/12/31(木) 19:59 JST（※記録開始時点以降の上昇量を集計）
+      </p>
+      <p class="footer-note">※非公式のファン向け可視化ツールです。GitHub Actionsにより約15分間隔で自動記録されます。</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

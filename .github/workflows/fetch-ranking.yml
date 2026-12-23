@@ -1,0 +1,45 @@
+name: Fetch SHOWROOM Ranking (Every 15 min)
+
+on:
+  schedule:
+    # Run every 15 minutes (UTC). Event runs until 2026-12-31 19:59 JST (10:59 UTC).
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-ranking
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch latest ranking snapshot
+        run: python scripts/fetch_ranking.py
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/history.json docs/data/latest.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          TS=$(TZ=Asia/Tokyo date "+%Y-%m-%d %H:%M JST")
+          git commit -m "chore(data): update ranking (${TS})"
+          git pull --rebase origin main || true
+          git push
