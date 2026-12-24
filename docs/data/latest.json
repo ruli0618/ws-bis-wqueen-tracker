@@ -5,8 +5,8 @@
     "start_jst": "2026-12-21T17:00:00+09:00",
     "end_jst": "2026-12-31T19:59:59+09:00"
   },
-  "updated_at": "2026-12-25T00:01:33+09:00",
-  "epoch": 1798124493,
+  "updated_at": "2026-12-25T05:41:21+09:00",
+  "epoch": 1798144881,
   "cute": {
     "total_score": 331944,
     "ranking": [
@@ -112,12 +112,12 @@
     ]
   },
   "cool": {
-    "total_score": 1672105,
+    "total_score": 1672345,
     "ranking": [
       {
         "room_id": 513587,
         "rank": 1,
-        "score": 589391,
+        "score": 589631,
         "is_live": false,
         "follower_num": 3356,
         "name": "NATSU （WHITE SCORPION）",
