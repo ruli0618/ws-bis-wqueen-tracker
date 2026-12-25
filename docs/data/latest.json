@@ -5,17 +5,17 @@
     "start_jst": "2026-12-21T17:00:00+09:00",
     "end_jst": "2026-12-31T19:59:59+09:00"
   },
-  "updated_at": "2026-12-25T05:41:21+09:00",
-  "epoch": 1798144881,
+  "updated_at": "2026-12-25T09:52:46+09:00",
+  "epoch": 1798159966,
   "cute": {
-    "total_score": 331944,
+    "total_score": 332719,
     "ranking": [
       {
         "room_id": 513583,
         "rank": 1,
         "score": 244942,
         "is_live": false,
-        "follower_num": 3796,
+        "follower_num": 3797,
         "name": "CHOCO （WHITE SCORPION）",
         "short_name": "CHOCO",
         "url_key": "CHOCO_whsp",
@@ -57,13 +57,13 @@
       {
         "room_id": 513585,
         "rank": 5,
-        "score": 8022,
+        "score": 8797,
         "is_live": false,
-        "follower_num": 5805,
+        "follower_num": 5807,
         "name": "HANNA （WHITE SCORPION）",
         "short_name": "HANNA",
         "url_key": "HANNA_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/08aca9aa19111520ba8f8cc4623df46af1d1e5d76a64646c70de1afec6195660_ss.png?v=1798066582"
+        "image_url": "https://static.showroom-live.com/image/room/cover/08aca9aa19111520ba8f8cc4623df46af1d1e5d76a64646c70de1afec6195660_ss.png?v=1798152938"
       },
       {
         "room_id": 513589,
@@ -112,7 +112,7 @@
     ]
   },
   "cool": {
-    "total_score": 1672345,
+    "total_score": 1672376,
     "ranking": [
       {
         "room_id": 513587,
@@ -161,13 +161,13 @@
       {
         "room_id": 513585,
         "rank": 5,
-        "score": 1011,
+        "score": 1042,
         "is_live": false,
-        "follower_num": 5805,
+        "follower_num": 5807,
         "name": "HANNA （WHITE SCORPION）",
         "short_name": "HANNA",
         "url_key": "HANNA_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/08aca9aa19111520ba8f8cc4623df46af1d1e5d76a64646c70de1afec6195660_ss.png?v=1798066582"
+        "image_url": "https://static.showroom-live.com/image/room/cover/08aca9aa19111520ba8f8cc4623df46af1d1e5d76a64646c70de1afec6195660_ss.png?v=1798152938"
       },
       {
         "room_id": 513581,
@@ -196,7 +196,7 @@
         "rank": 8,
         "score": 61,
         "is_live": false,
-        "follower_num": 3796,
+        "follower_num": 3797,
         "name": "CHOCO （WHITE SCORPION）",
         "short_name": "CHOCO",
         "url_key": "CHOCO_whsp",
