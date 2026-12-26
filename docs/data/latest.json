@@ -5,28 +5,28 @@
     "start_jst": "2026-12-21T17:00:00+09:00",
     "end_jst": "2026-12-31T19:59:59+09:00"
   },
-  "updated_at": "2026-12-26T22:49:11+09:00",
-  "epoch": 1798292951,
+  "updated_at": "2026-12-27T03:42:47+09:00",
+  "epoch": 1798310567,
   "cute": {
-    "total_score": 389583,
+    "total_score": 773736,
     "ranking": [
       {
         "room_id": 513583,
         "rank": 1,
-        "score": 299116,
+        "score": 679744,
         "is_live": false,
-        "follower_num": 3796,
+        "follower_num": 3805,
         "name": "CHOCO （WHITE SCORPION）",
         "short_name": "CHOCO",
         "url_key": "CHOCO_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/a659ba5ef759a2c0268be9b9d279201136f56e31be8f4a7610f205a582d16067_ss.png?v=1798207245"
+        "image_url": "https://static.showroom-live.com/image/room/cover/a659ba5ef759a2c0268be9b9d279201136f56e31be8f4a7610f205a582d16067_ss.png?v=1798298342"
       },
       {
         "room_id": 513581,
         "rank": 2,
         "score": 50280,
         "is_live": false,
-        "follower_num": 3680,
+        "follower_num": 3682,
         "name": "ALLY （WHITE SCORPION）",
         "short_name": "ALLY",
         "url_key": "ALLY_whsp",
@@ -35,24 +35,24 @@
       {
         "room_id": 513586,
         "rank": 3,
-        "score": 15867,
+        "score": 17736,
         "is_live": false,
-        "follower_num": 3547,
+        "follower_num": 3546,
         "name": "MOMO （WHITE SCORPION）",
         "short_name": "MOMO",
         "url_key": "MOMO_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/840e1065abf24b74c946bd76122825efe6cc2e911e03064cd3fe88f8eb9d85cf_ss.png?v=1798210190"
+        "image_url": "https://static.showroom-live.com/image/room/cover/840e1065abf24b74c946bd76122825efe6cc2e911e03064cd3fe88f8eb9d85cf_ss.png?v=1798295429"
       },
       {
         "room_id": 513582,
         "rank": 4,
-        "score": 11957,
+        "score": 13493,
         "is_live": false,
-        "follower_num": 3904,
+        "follower_num": 3906,
         "name": "AOI （WHITE SCORPION）",
         "short_name": "AOI",
         "url_key": "AOI_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/6723ec10b842a4d67cbada1b342ed352311eb1d6ffc22e7e6499c2f49ebfd72e_ss.png?v=1798117517"
+        "image_url": "https://static.showroom-live.com/image/room/cover/6723ec10b842a4d67cbada1b342ed352311eb1d6ffc22e7e6499c2f49ebfd72e_ss.png?v=1798295363"
       },
       {
         "room_id": 513585,
@@ -79,24 +79,24 @@
       {
         "room_id": 513587,
         "rank": 7,
-        "score": 570,
+        "score": 690,
         "is_live": false,
         "follower_num": 3358,
         "name": "NATSU （WHITE SCORPION）",
         "short_name": "NATSU",
         "url_key": "NATSU_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/0c58d7df9ce46fd56a25827c33cf11680b47cd644b60884338401b8563c6cc24_ss.png?v=1798210841"
+        "image_url": "https://static.showroom-live.com/image/room/cover/0c58d7df9ce46fd56a25827c33cf11680b47cd644b60884338401b8563c6cc24_ss.png?v=1798295430"
       },
       {
         "room_id": 513580,
         "rank": 8,
         "score": 380,
         "is_live": false,
-        "follower_num": 3391,
+        "follower_num": 3393,
         "name": "ACO （WHITE SCORPION）",
         "short_name": "ACO",
         "url_key": "ACO_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/f88a183958baddf7615eaa4c0d073928b3f539ea20baf54d593d8a75ffcc3d4c_ss.png?v=1798210812"
+        "image_url": "https://static.showroom-live.com/image/room/cover/f88a183958baddf7615eaa4c0d073928b3f539ea20baf54d593d8a75ffcc3d4c_ss.png?v=1798295760"
       },
       {
         "room_id": 513588,
@@ -107,56 +107,56 @@
         "name": "NAVI （WHITE SCORPION）",
         "short_name": "NAVI",
         "url_key": "NAVI_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/8bf906ea897de045fd05d44a9b04fd599757ef474289c2be4513fbe7e7a094dd_ss.png?v=1798207248"
+        "image_url": "https://static.showroom-live.com/image/room/cover/8bf906ea897de045fd05d44a9b04fd599757ef474289c2be4513fbe7e7a094dd_ss.png?v=1798295668"
       }
     ]
   },
   "cool": {
-    "total_score": 1794651,
+    "total_score": 1918457,
     "ranking": [
       {
-        "room_id": 513587,
-        "rank": 1,
-        "score": 633381,
-        "is_live": false,
-        "follower_num": 3358,
-        "name": "NATSU （WHITE SCORPION）",
-        "short_name": "NATSU",
-        "url_key": "NATSU_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/0c58d7df9ce46fd56a25827c33cf11680b47cd644b60884338401b8563c6cc24_ss.png?v=1798210841"
-      },
-      {
         "room_id": 513588,
-        "rank": 2,
-        "score": 615892,
+        "rank": 1,
+        "score": 670783,
         "is_live": false,
         "follower_num": 2921,
         "name": "NAVI （WHITE SCORPION）",
         "short_name": "NAVI",
         "url_key": "NAVI_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/8bf906ea897de045fd05d44a9b04fd599757ef474289c2be4513fbe7e7a094dd_ss.png?v=1798207248"
+        "image_url": "https://static.showroom-live.com/image/room/cover/8bf906ea897de045fd05d44a9b04fd599757ef474289c2be4513fbe7e7a094dd_ss.png?v=1798295668"
+      },
+      {
+        "room_id": 513587,
+        "rank": 2,
+        "score": 664834,
+        "is_live": false,
+        "follower_num": 3358,
+        "name": "NATSU （WHITE SCORPION）",
+        "short_name": "NATSU",
+        "url_key": "NATSU_whsp",
+        "image_url": "https://static.showroom-live.com/image/room/cover/0c58d7df9ce46fd56a25827c33cf11680b47cd644b60884338401b8563c6cc24_ss.png?v=1798295430"
       },
       {
         "room_id": 513580,
         "rank": 3,
-        "score": 540563,
+        "score": 577995,
         "is_live": false,
-        "follower_num": 3391,
+        "follower_num": 3393,
         "name": "ACO （WHITE SCORPION）",
         "short_name": "ACO",
         "url_key": "ACO_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/f88a183958baddf7615eaa4c0d073928b3f539ea20baf54d593d8a75ffcc3d4c_ss.png?v=1798210812"
+        "image_url": "https://static.showroom-live.com/image/room/cover/f88a183958baddf7615eaa4c0d073928b3f539ea20baf54d593d8a75ffcc3d4c_ss.png?v=1798295760"
       },
       {
         "room_id": 513582,
         "rank": 4,
         "score": 2330,
         "is_live": false,
-        "follower_num": 3904,
+        "follower_num": 3906,
         "name": "AOI （WHITE SCORPION）",
         "short_name": "AOI",
         "url_key": "AOI_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/6723ec10b842a4d67cbada1b342ed352311eb1d6ffc22e7e6499c2f49ebfd72e_ss.png?v=1798117517"
+        "image_url": "https://static.showroom-live.com/image/room/cover/6723ec10b842a4d67cbada1b342ed352311eb1d6ffc22e7e6499c2f49ebfd72e_ss.png?v=1798295363"
       },
       {
         "room_id": 513585,
@@ -174,7 +174,7 @@
         "rank": 6,
         "score": 751,
         "is_live": false,
-        "follower_num": 3680,
+        "follower_num": 3682,
         "name": "ALLY （WHITE SCORPION）",
         "short_name": "ALLY",
         "url_key": "ALLY_whsp",
@@ -185,22 +185,22 @@
         "rank": 7,
         "score": 464,
         "is_live": false,
-        "follower_num": 3796,
+        "follower_num": 3805,
         "name": "CHOCO （WHITE SCORPION）",
         "short_name": "CHOCO",
         "url_key": "CHOCO_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/a659ba5ef759a2c0268be9b9d279201136f56e31be8f4a7610f205a582d16067_ss.png?v=1798207245"
+        "image_url": "https://static.showroom-live.com/image/room/cover/a659ba5ef759a2c0268be9b9d279201136f56e31be8f4a7610f205a582d16067_ss.png?v=1798298342"
       },
       {
         "room_id": 513586,
         "rank": 8,
-        "score": 228,
+        "score": 258,
         "is_live": false,
-        "follower_num": 3547,
+        "follower_num": 3546,
         "name": "MOMO （WHITE SCORPION）",
         "short_name": "MOMO",
         "url_key": "MOMO_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/840e1065abf24b74c946bd76122825efe6cc2e911e03064cd3fe88f8eb9d85cf_ss.png?v=1798210190"
+        "image_url": "https://static.showroom-live.com/image/room/cover/840e1065abf24b74c946bd76122825efe6cc2e911e03064cd3fe88f8eb9d85cf_ss.png?v=1798295429"
       }
     ]
   }
