@@ -5,8 +5,8 @@
     "start_jst": "2026-12-21T17:00:00+09:00",
     "end_jst": "2026-12-31T19:59:59+09:00"
   },
-  "updated_at": "2026-12-26T09:39:02+09:00",
-  "epoch": 1798245542,
+  "updated_at": "2026-12-26T15:45:03+09:00",
+  "epoch": 1798267503,
   "cute": {
     "total_score": 389583,
     "ranking": [
@@ -59,7 +59,7 @@
         "rank": 5,
         "score": 9527,
         "is_live": false,
-        "follower_num": 5810,
+        "follower_num": 5809,
         "name": "HANNA （WHITE SCORPION）",
         "short_name": "HANNA",
         "url_key": "HANNA_whsp",
@@ -163,7 +163,7 @@
         "rank": 5,
         "score": 1042,
         "is_live": false,
-        "follower_num": 5810,
+        "follower_num": 5809,
         "name": "HANNA （WHITE SCORPION）",
         "short_name": "HANNA",
         "url_key": "HANNA_whsp",
