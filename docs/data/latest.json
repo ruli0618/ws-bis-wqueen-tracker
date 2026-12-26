@@ -5,10 +5,10 @@
     "start_jst": "2026-12-21T17:00:00+09:00",
     "end_jst": "2026-12-31T19:59:59+09:00"
   },
-  "updated_at": "2026-12-26T05:39:45+09:00",
-  "epoch": 1798231185,
+  "updated_at": "2026-12-26T09:39:02+09:00",
+  "epoch": 1798245542,
   "cute": {
-    "total_score": 388853,
+    "total_score": 389583,
     "ranking": [
       {
         "room_id": 513583,
@@ -57,13 +57,13 @@
       {
         "room_id": 513585,
         "rank": 5,
-        "score": 8797,
+        "score": 9527,
         "is_live": false,
-        "follower_num": 5807,
+        "follower_num": 5810,
         "name": "HANNA （WHITE SCORPION）",
         "short_name": "HANNA",
         "url_key": "HANNA_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/08aca9aa19111520ba8f8cc4623df46af1d1e5d76a64646c70de1afec6195660_ss.png?v=1798152938"
+        "image_url": "https://static.showroom-live.com/image/room/cover/08aca9aa19111520ba8f8cc4623df46af1d1e5d76a64646c70de1afec6195660_ss.png?v=1798239200"
       },
       {
         "room_id": 513589,
@@ -163,11 +163,11 @@
         "rank": 5,
         "score": 1042,
         "is_live": false,
-        "follower_num": 5807,
+        "follower_num": 5810,
         "name": "HANNA （WHITE SCORPION）",
         "short_name": "HANNA",
         "url_key": "HANNA_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/08aca9aa19111520ba8f8cc4623df46af1d1e5d76a64646c70de1afec6195660_ss.png?v=1798152938"
+        "image_url": "https://static.showroom-live.com/image/room/cover/08aca9aa19111520ba8f8cc4623df46af1d1e5d76a64646c70de1afec6195660_ss.png?v=1798239200"
       },
       {
         "room_id": 513581,
