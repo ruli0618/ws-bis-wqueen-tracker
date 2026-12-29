@@ -5,10 +5,10 @@
     "start_jst": "2026-12-21T17:00:00+09:00",
     "end_jst": "2026-12-31T19:59:59+09:00"
   },
-  "updated_at": "2026-12-29T01:21:20+09:00",
-  "epoch": 1798474880,
+  "updated_at": "2026-12-29T09:45:54+09:00",
+  "epoch": 1798505154,
   "cute": {
-    "total_score": 813086,
+    "total_score": 813457,
     "ranking": [
       {
         "room_id": 513583,
@@ -57,13 +57,13 @@
       {
         "room_id": 513585,
         "rank": 5,
-        "score": 12065,
+        "score": 12436,
         "is_live": false,
-        "follower_num": 5818,
+        "follower_num": 5821,
         "name": "HANNA （WHITE SCORPION）",
         "short_name": "HANNA",
         "url_key": "HANNA_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/08aca9aa19111520ba8f8cc4623df46af1d1e5d76a64646c70de1afec6195660_ss.png?v=1798428803"
+        "image_url": "https://static.showroom-live.com/image/room/cover/08aca9aa19111520ba8f8cc4623df46af1d1e5d76a64646c70de1afec6195660_ss.png?v=1798504175"
       },
       {
         "room_id": 513589,
@@ -85,18 +85,18 @@
         "name": "NATSU （WHITE SCORPION）",
         "short_name": "NATSU",
         "url_key": "NATSU_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/0c58d7df9ce46fd56a25827c33cf11680b47cd644b60884338401b8563c6cc24_ss.png?v=1798465896"
+        "image_url": "https://static.showroom-live.com/image/room/cover/0c58d7df9ce46fd56a25827c33cf11680b47cd644b60884338401b8563c6cc24_ss.png?v=1798504289"
       },
       {
         "room_id": 513580,
         "rank": 8,
         "score": 575,
         "is_live": false,
-        "follower_num": 3396,
+        "follower_num": 3398,
         "name": "ACO （WHITE SCORPION）",
         "short_name": "ACO",
         "url_key": "ACO_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/f88a183958baddf7615eaa4c0d073928b3f539ea20baf54d593d8a75ffcc3d4c_ss.png?v=1798465687"
+        "image_url": "https://static.showroom-live.com/image/room/cover/f88a183958baddf7615eaa4c0d073928b3f539ea20baf54d593d8a75ffcc3d4c_ss.png?v=1798504277"
       },
       {
         "room_id": 513588,
@@ -112,7 +112,7 @@
     ]
   },
   "cool": {
-    "total_score": 2296813,
+    "total_score": 2369567,
     "ranking": [
       {
         "room_id": 513588,
@@ -128,24 +128,24 @@
       {
         "room_id": 513587,
         "rank": 2,
-        "score": 763945,
+        "score": 781520,
         "is_live": false,
         "follower_num": 3359,
         "name": "NATSU （WHITE SCORPION）",
         "short_name": "NATSU",
         "url_key": "NATSU_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/0c58d7df9ce46fd56a25827c33cf11680b47cd644b60884338401b8563c6cc24_ss.png?v=1798465896"
+        "image_url": "https://static.showroom-live.com/image/room/cover/0c58d7df9ce46fd56a25827c33cf11680b47cd644b60884338401b8563c6cc24_ss.png?v=1798504289"
       },
       {
         "room_id": 513580,
         "rank": 3,
-        "score": 667715,
+        "score": 722894,
         "is_live": false,
-        "follower_num": 3396,
+        "follower_num": 3398,
         "name": "ACO （WHITE SCORPION）",
         "short_name": "ACO",
         "url_key": "ACO_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/f88a183958baddf7615eaa4c0d073928b3f539ea20baf54d593d8a75ffcc3d4c_ss.png?v=1798465687"
+        "image_url": "https://static.showroom-live.com/image/room/cover/f88a183958baddf7615eaa4c0d073928b3f539ea20baf54d593d8a75ffcc3d4c_ss.png?v=1798504277"
       },
       {
         "room_id": 513582,
@@ -163,11 +163,11 @@
         "rank": 5,
         "score": 1155,
         "is_live": false,
-        "follower_num": 5818,
+        "follower_num": 5821,
         "name": "HANNA （WHITE SCORPION）",
         "short_name": "HANNA",
         "url_key": "HANNA_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/08aca9aa19111520ba8f8cc4623df46af1d1e5d76a64646c70de1afec6195660_ss.png?v=1798428803"
+        "image_url": "https://static.showroom-live.com/image/room/cover/08aca9aa19111520ba8f8cc4623df46af1d1e5d76a64646c70de1afec6195660_ss.png?v=1798504175"
       },
       {
         "room_id": 513581,
