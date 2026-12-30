@@ -5,8 +5,8 @@
     "start_jst": "2026-12-21T17:00:00+09:00",
     "end_jst": "2026-12-31T19:59:59+09:00"
   },
-  "updated_at": "2026-12-31T03:06:33+09:00",
-  "epoch": 1798653993,
+  "updated_at": "2026-12-31T08:40:11+09:00",
+  "epoch": 1798674011,
   "cute": {
     "total_score": 842795,
     "ranking": [
@@ -80,12 +80,12 @@
         "room_id": 513587,
         "rank": 7,
         "score": 920,
-        "is_live": false,
-        "follower_num": 3368,
+        "is_live": true,
+        "follower_num": 3371,
         "name": "NATSU （WHITE SCORPION）",
         "short_name": "NATSU",
         "url_key": "NATSU_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/0c58d7df9ce46fd56a25827c33cf11680b47cd644b60884338401b8563c6cc24_ss.png?v=1798641116"
+        "image_url": "https://static.showroom-live.com/image/room/cover/0c58d7df9ce46fd56a25827c33cf11680b47cd644b60884338401b8563c6cc24_ss.png?v=1798670290"
       },
       {
         "room_id": 513580,
@@ -103,7 +103,7 @@
         "rank": 9,
         "score": 347,
         "is_live": false,
-        "follower_num": 2930,
+        "follower_num": 2929,
         "name": "NAVI （WHITE SCORPION）",
         "short_name": "NAVI",
         "url_key": "NAVI_whsp",
@@ -112,14 +112,14 @@
     ]
   },
   "cool": {
-    "total_score": 2987526,
+    "total_score": 3013381,
     "ranking": [
       {
         "room_id": 513588,
         "rank": 1,
         "score": 1137451,
         "is_live": false,
-        "follower_num": 2930,
+        "follower_num": 2929,
         "name": "NAVI （WHITE SCORPION）",
         "short_name": "NAVI",
         "url_key": "NAVI_whsp",
@@ -128,13 +128,13 @@
       {
         "room_id": 513587,
         "rank": 2,
-        "score": 1049392,
-        "is_live": false,
-        "follower_num": 3368,
+        "score": 1075247,
+        "is_live": true,
+        "follower_num": 3371,
         "name": "NATSU （WHITE SCORPION）",
         "short_name": "NATSU",
         "url_key": "NATSU_whsp",
-        "image_url": "https://static.showroom-live.com/image/room/cover/0c58d7df9ce46fd56a25827c33cf11680b47cd644b60884338401b8563c6cc24_ss.png?v=1798641116"
+        "image_url": "https://static.showroom-live.com/image/room/cover/0c58d7df9ce46fd56a25827c33cf11680b47cd644b60884338401b8563c6cc24_ss.png?v=1798670290"
       },
       {
         "room_id": 513580,
